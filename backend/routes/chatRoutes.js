@@ -1,8 +1,9 @@
-const express= require("express")
-const router= express.Router()
 
-const {sendMessage}=require("../controllers/chatcontroller")
+import { Router } from 'express';
+import { sendMessage } from '../controllers/chatController.js';
 
-router.post("/",sendMessage)
+const router = Router();
 
-module.exports=router
+router.post('/', sendMessage);
+
+export default router;
